@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+dotenv = "0.9.9"
+pydantic = "2.12.3"
+google = "3.0.0"
+google-genai = "1.60.0"
+pyvis = "0.3.2"
+rdflib = "7.5.0"
+openai = "2.16.0"
+scikit-learn = "1.6.1"
+
+[dev-packages]
+ipykernel = "*"
+
+[requires]
+python_version = "3.13"
